@@ -154,24 +154,29 @@ OpenAI, Anthropic API and Mistral need an organization admin key; a personal key
 | | Free | Pro |
 |---|:---:|:---:|
 | **Price** | $0, no time limit | **$14.99 one-time**, no subscription |
-| Providers | 1 of your choice | All 11 |
-| History | Today and 7 days | 30 days |
-| Menu bar spend and limits, pace marker | ✓ | ✓ |
-| Focus Mode session budgets | ✓ | ✓ |
-| AI subscription tracking | ✓ | ✓ |
+| Providers | 1 | All available |
+| Live limits, resets and forecasts | ✓ | ✓ |
+| Spend for today, 7 or 30 days | ✓ | ✓ |
+| Menu bar live metric | ✓ | ✓ |
+| Morning digest | ✓ | ✓ |
+| Subscription tracking | ✓ | ✓ |
+| Focus Mode | ✓ | ✓ |
 | Privacy Audit Log | ✓ | ✓ |
-| Notch Approvals for Claude Code and Codex | | ✓ |
+| Notch Approvals for Claude Code and Codex | Demo | ✓ |
 | Desktop widgets | | ✓ |
-| Liquid notch reset animation | | ✓ |
-| Usage Intelligence and Value per 1% | | ✓ |
-| Reset history and insights export | | ✓ |
-| Per-provider daily and weekly budgets | | ✓ |
-| CSV export and weekly summary | | ✓ |
-| Sessions tab with cost breakdown | | ✓ |
-| Token Card | | ✓ |
-| Priority email support | | ✓ |
+| Full history, any range | | ✓ |
+| Projects, models and sessions | | ✓ |
+| Plan Advisor and Plan Value | | ✓ |
+| Reset history and early resets | | ✓ |
+| Budget caps and spend alerts | | ✓ |
+| Liquid notch reset celebrations | | ✓ |
+| CSV export and weekly PNG report | | ✓ |
+| Shareable Token Card | | ✓ |
+| Lifetime updates | | ✓ |
 
-Pro includes future updates. It is licensed per Mac and comes with a 14-day money-back guarantee. If you bought Pro at the $7.99 launch price, you keep everything, including future updates.
+The short pace forecast under each limit is Free; the runway forecasts in the Usage Intelligence window are Pro.
+
+Pro is licensed per Mac and comes with a 14-day money-back guarantee. If you bought Pro at the $7.99 launch price, you keep everything, including future updates.
 
 ## Privacy and security
 
