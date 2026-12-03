@@ -13,9 +13,10 @@ Claude Code · Claude · Codex · Cursor · GitHub Copilot · OpenAI · Anthropi
 [![Download for macOS](https://img.shields.io/badge/Download%20for%20macOS-free-F59E0B?style=for-the-badge&logo=apple&logoColor=white)](https://www.tokens4breakfast.app/download?source=github_readme)
 [![Website](https://img.shields.io/badge/tokens4breakfast.app-website-2B2520?style=for-the-badge)](https://www.tokens4breakfast.app)
 
-![Version](https://img.shields.io/badge/version-2.0.19-F59E0B)
+![Version](https://img.shields.io/badge/version-2.2-F59E0B)
 ![macOS 14.6+](https://img.shields.io/badge/macOS-14.6%2B-000000?logo=apple&logoColor=white)
 ![Apple Silicon & Intel](https://img.shields.io/badge/Apple%20Silicon%20%26%20Intel-%E2%9C%93-555)
+![English & Deutsch](https://img.shields.io/badge/English%20%26%20Deutsch-%E2%9C%93-555)
 ![Pro](https://img.shields.io/badge/Pro-%2414.99%20one--time-F59E0B)
 ![No telemetry](https://img.shields.io/badge/telemetry-none-1ca86a)
 [![Stars](https://img.shields.io/github/stars/onekapisch/Tokens-4-Breakfast?style=social)](https://github.com/onekapisch/Tokens-4-Breakfast/stargazers)
@@ -66,6 +67,21 @@ Tokens 4 Breakfast keeps both numbers in your menu bar while you work: what your
 - **Focus Mode.** Set a dollar budget for a work session and get warned at 80% and 100%.
 - **Your currency.** Show spend in EUR, GBP and more, at a conversion rate you set.
 - **Privacy Audit Log.** Every outbound request the app makes is logged in Settings, with host, reason and time.
+- **English and German.** The whole app is translated into German, with numbers, money and dates in your region's format.
+
+## New in 2.2: Notch Approvals <sup>Pro</sup>
+
+<p align="center">
+  <img src="docs/readme/notch-approvals.png" alt="A Claude Code permission request dropped from the MacBook notch: the command, a short description, an orange Network dot, and Deny and Allow buttons" width="100%">
+</p>
+
+Claude Code and Codex permission prompts drop from the notch, so you can answer them without switching to the terminal. **Return** allows, **Esc** denies, or click.
+
+- **Keep typing.** With Accessibility allowed, focus stays in the app you are working in. If you are typing when a card appears, Return keeps going to your app; Option-Return answers the card.
+- **A risk dot.** Commands that delete data, use admin rights or reach the network are marked. Nothing is ever labelled safe.
+- **One switch per agent.** Settings > Approvals adds a single permission hook to Claude Code or Codex and backs up the file first. Switching it off removes exactly that hook.
+- **Fails open.** A request you do not answer within 25 seconds goes back to the session's own prompt, and so does any error. Nothing shows on a locked or sleeping screen.
+- **Stays on your Mac.** Requests are never stored, logged or sent anywhere; the app keeps only a count of answers.
 
 ## Usage Intelligence <sup>Pro</sup>
 
@@ -80,6 +96,20 @@ A full dashboard for heavy users: **Limit Runway** (when you will hit each cap a
 </p>
 
 **Since 2.0.17: what 1% of your limit buys.** How much work each 1% of your weekly Claude or Codex limit covers, compared with last week, so you can see when a limit tightens.
+
+**Since 2.1: reset history and insights export.** Every limit reset with its declared and detected time and usage before and after, and a one-click export of your insights as CSV files.
+
+<table>
+  <tr>
+    <td width="45%" valign="top">
+      <img src="docs/readme/widget-large.png" alt="The large desktop widget: Claude session at 78% warming, weekly and Opus healthy, Codex weekly at 88% critical, Grok weekly at 33%, and a Copilot plan, with $21,336 of API-equivalent value" width="100%">
+    </td>
+    <td width="55%" valign="top">
+      <p><b>Desktop widgets.</b> Small, medium and large widgets show your closest limit, every connected provider, or every limit at once. Data older than 30 minutes is greyed out with the time of its last reading, so a stale figure never looks live.</p>
+      <p><b>The liquid notch.</b> When a limit resets, the notch celebrates in one of three styles, Dew, Mercury or Ferro, each with its own soft sound. Gold for a scheduled reset, mint for one outside the declared window.</p>
+    </td>
+  </tr>
+</table>
 
 Pro also adds per-provider daily and weekly **budgets** with alerts, **CSV export**, a weekly summary and the shareable **Token Card**.
 
@@ -130,7 +160,11 @@ OpenAI, Anthropic API and Mistral need an organization admin key; a personal key
 | Focus Mode session budgets | ✓ | ✓ |
 | AI subscription tracking | ✓ | ✓ |
 | Privacy Audit Log | ✓ | ✓ |
+| Notch Approvals for Claude Code and Codex | | ✓ |
+| Desktop widgets | | ✓ |
+| Liquid notch reset animation | | ✓ |
 | Usage Intelligence and Value per 1% | | ✓ |
+| Reset history and insights export | | ✓ |
 | Per-provider daily and weekly budgets | | ✓ |
 | CSV export and weekly summary | | ✓ |
 | Sessions tab with cost breakdown | | ✓ |
@@ -145,6 +179,7 @@ Pro includes future updates. It is licensed per Mac and comes with a 14-day mone
 - **No prompts, ever.** The app keeps usage metadata only (token counts, model, timestamp, cost). Your prompts and responses are never stored or sent anywhere.
 - **No telemetry.** The only network calls go to the providers you connect, a license check when you activate Pro, and the update check. Each one appears in the Privacy Audit Log.
 - **Credentials in the Keychain.** API keys and sessions are stored in the macOS Keychain and sent only to the matching provider.
+- **Approvals stay local.** Notch Approvals talks to Claude Code and Codex over a private local socket that only the signed app can use. Requests are never stored or sent.
 - **Signed and notarized** by Apple, with the hardened runtime. Built in Germany.
 
 See [SECURITY.md](SECURITY.md) for how to report a vulnerability.
@@ -173,6 +208,10 @@ Homebrew 7 and later only load casks from taps you have trusted, so `brew tap` a
 
 | Version | Highlights |
 |---|---|
+| **2.2** · 2 Dec 2026 | Notch Approvals (Pro): answer Claude Code and Codex permission prompts from the notch with Return or Esc, a risk dot for risky commands, and a 25-second fall-back to the normal prompt |
+| **2.1.1** · 21 Nov 2026 | A steadier reset chime: a sound that cannot start no longer affects the app |
+| **2.1** · 16 Nov 2026 | Liquid notch reset animation (Dew, Mercury, Ferro) with its own sounds, desktop widgets, reset history and insights export (Pro) |
+| **2.0.20** · 15 Nov 2026 | Tokens 4 Breakfast in German, with numbers, money and dates in your region's format |
 | **2.0.19** · 1 Nov 2026 | Claude Max and Ultra plan names, weekly-only limits on verified Ultra accounts, Max and Ultra API credits shown but not counted, X Subscription plans for Grok and Cursor, and GPT-6.1 Terra priced |
 | **2.0.18** · 23 Oct 2026 | Sharper pace marker with overshoot and headroom shading, clearer OpenRouter connection errors, safer Keychain reads, and Claude Haiku 5.5 priced |
 | **2.0.17** · 4 Oct 2026 | Pace marker on every 5-hour and weekly limit, Codex credits watch, value per 1% of your limit (Pro), and Claude Opus 5.5 / Sonnet 5.5 and GPT-6.1 Sol priced |
@@ -219,6 +258,12 @@ Those providers report limits or a balance, not spend, and the app does not inve
 <summary><b>What about Gemini?</b></summary>
 <br>
 Google does not currently expose the account usage data the app needs, so Gemini stays disabled until it does.
+</details>
+
+<details>
+<summary><b>What does Notch Approvals change in my Claude Code or Codex setup?</b></summary>
+<br>
+One permission hook, added when you switch an agent on in Settings > Approvals (in <code>~/.claude/settings.json</code> or <code>~/.codex/hooks.json</code>). Everything else in those files is kept, the first change is backed up, and switching off removes exactly that hook. If the app is not running or anything goes wrong, you get the normal prompt.
 </details>
 
 <details>
