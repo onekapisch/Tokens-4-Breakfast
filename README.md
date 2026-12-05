@@ -13,7 +13,7 @@ Claude Code · Claude · Codex · Cursor · GitHub Copilot · OpenAI · Anthropi
 [![Download for macOS](https://img.shields.io/badge/Download%20for%20macOS-free-F59E0B?style=for-the-badge&logo=apple&logoColor=white)](https://www.tokens4breakfast.app/download?source=github_readme)
 [![Website](https://img.shields.io/badge/tokens4breakfast.app-website-2B2520?style=for-the-badge)](https://www.tokens4breakfast.app)
 
-![Version](https://img.shields.io/badge/version-2.2-F59E0B)
+![Version](https://img.shields.io/badge/version-2.2.1-F59E0B)
 ![macOS 14.6+](https://img.shields.io/badge/macOS-14.6%2B-000000?logo=apple&logoColor=white)
 ![Apple Silicon & Intel](https://img.shields.io/badge/Apple%20Silicon%20%26%20Intel-%E2%9C%93-555)
 ![English & Deutsch](https://img.shields.io/badge/English%20%26%20Deutsch-%E2%9C%93-555)
@@ -213,6 +213,7 @@ Homebrew 7 and later only load casks from taps you have trusted, so `brew tap` a
 
 | Version | Highlights |
 |---|---|
+| **2.2.1** · 5 Dec 2026 | Bugs 4 Breakfast: a new app icon, Settings › License lists what Free and Pro include, and clearer wording in English and German |
 | **2.2** · 2 Dec 2026 | Notch Approvals (Pro): answer Claude Code and Codex permission prompts from the notch with Return or Esc, a risk dot for risky commands, and a 25-second fall-back to the normal prompt |
 | **2.1.1** · 21 Nov 2026 | A steadier reset chime: a sound that cannot start no longer affects the app |
 | **2.1** · 16 Nov 2026 | Liquid notch reset animation (Dew, Mercury, Ferro) with its own sounds, desktop widgets, reset history and insights export (Pro) |
